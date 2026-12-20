@@ -1,0 +1,6 @@
+﻿SENSOR heat UNIT C RANGE 0 TO 60
+PUMP p6 MAX 15 min
+LET safe_temp = 35 C
+RULE r7 PRIORITY 2
+PUMP p6 ON FOR 5 min
+END

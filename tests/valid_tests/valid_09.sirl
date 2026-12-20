@@ -1,0 +1,7 @@
+﻿SENSOR moisture UNIT % RANGE 0 TO 100
+PUMP p8 MAX 30 min
+RULE r9 PRIORITY 2
+IF NOT moisture > 70 % THEN
+PUMP p8 ON FOR 10 min
+END
+END

@@ -1,0 +1,3 @@
+﻿SENSOR soil_moisture UNIT % RANGE 0 TO 100
+PUMP pump1 MAX 30 min
+@

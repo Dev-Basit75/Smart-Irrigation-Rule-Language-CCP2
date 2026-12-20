@@ -1,0 +1,6 @@
+﻿SENSOR depth UNIT cm RANGE 0 TO 100
+PUMP p2 MAX 60 sec
+LET limit = 20 cm
+RULE r3 PRIORITY 3
+PUMP p2 OFF
+END

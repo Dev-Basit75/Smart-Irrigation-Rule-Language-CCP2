@@ -1,0 +1,6 @@
+﻿SENSOR soil_moisture UNIT % RANGE 0 100
+PUMP pump1 MAX 30 min
+
+RULE water_wheat PRIORITY 2
+    PUMP pump1 OFF
+END

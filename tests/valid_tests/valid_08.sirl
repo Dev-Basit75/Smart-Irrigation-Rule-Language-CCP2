@@ -1,0 +1,7 @@
+﻿SENSOR water_level UNIT cm RANGE 0 TO 200
+PUMP p7 MAX 90 sec
+RULE r8 PRIORITY 3
+IF water_level >= 50 cm THEN
+PUMP p7 OFF
+END
+END

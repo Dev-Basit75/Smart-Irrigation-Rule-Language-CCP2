@@ -1,0 +1,3 @@
+﻿RULE water_wheat PRIORITY 2
+    PUMP unknown_pump ON FOR 10 min
+END

@@ -1,0 +1,8 @@
+﻿SENSOR moisture UNIT % RANGE 0 TO 100
+PUMP p3 MAX 30 min
+LET threshold = 40 %
+RULE r4 PRIORITY 1
+IF moisture > threshold THEN
+PUMP p3 OFF
+END
+END

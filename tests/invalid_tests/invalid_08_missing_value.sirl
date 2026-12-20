@@ -1,0 +1,8 @@
+﻿SENSOR soil UNIT % RANGE 0 TO 100
+PUMP p1 MAX 30 min
+LET threshold = 30 %
+RULE r1 PRIORITY 1
+IF soil < THEN
+PUMP p1 OFF
+END
+END
